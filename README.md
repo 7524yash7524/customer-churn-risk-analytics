@@ -4,6 +4,10 @@ A calibrated churn model for a telecom provider that ranks customers by the **ex
 
 **Live dashboard:** [Customer Retention Risk Dashboard](https://customer-churn-risk-analytics-bogmrxieudfevykczcxoht.streamlit.app/)
 
+*The free app sleeps when nobody has used it for a while. If you see a wake-up screen, click the button and give it about 30 seconds.*
+
+![Customer Retention Risk Dashboard: customers scored, base churn rate, high-risk count and expected value saved](docs/dashboard.jpg)
+
 ## The business question
 
 The telecom in this dataset loses about 27% of its customers (26.5% in the IBM Telco data, 7,043 customers). Contacting every at-risk customer wastes money. The goal is to decide **who is worth saving**, and to check that the model's probabilities can be trusted.
