@@ -1,5 +1,7 @@
 # Customer Retention Risk & Value-Based Targeting
 
+[![tests](https://github.com/7524yash7524/customer-churn-risk-analytics/actions/workflows/tests.yml/badge.svg)](https://github.com/7524yash7524/customer-churn-risk-analytics/actions/workflows/tests.yml)
+
 A calibrated churn model for a telecom provider that ranks customers by the **expected return on retention spend**, not by churn risk alone.
 
 **Live dashboard:** [Customer Retention Risk Dashboard](https://customer-churn-risk-analytics-bogmrxieudfevykczcxoht.streamlit.app/)
@@ -63,6 +65,15 @@ streamlit run app.py
 ```
 
 Data: [IBM Telco Customer Churn](https://www.kaggle.com/datasets/blastchar/telco-customer-churn)
+
+## Tests
+
+```bash
+pip install numpy pandas scikit-learn joblib pytest
+pytest -q
+```
+
+The tests rerun steps 2 and 3 on the cleaned data and check that they reproduce the published ROC-AUC and dollar figures (within 1–2%, since scikit-learn versions differ slightly), plus the scoring rules on a hand-made example.
 
 ## Author
 
